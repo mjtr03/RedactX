@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RedactX | Document Privacy</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+<script src="/static/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">R</div>
+                <span>Redact<span class="brand-highlight">X</span></span>
+            </div>
+
+            <div class="sidebar-label">WORKSPACE</div>
+
+            <nav class="navigation">
+                <a href="#" class="nav-item active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span>◈</span> Documents
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span>◷</span> Activity
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="security-status">
+                    <span class="status-dot"></span>
+                    Local environment
+                </div>
+                <p>RedactX v0.1.0</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="breadcrumb">Workspace / Dashboard</p>
+                    <h1>Document Privacy Dashboard</h1>
+                </div>
+
+                <div class="user-avatar">RX</div>
+            </header>
+
+
+            <!-- Welcome section -->
+            <section class="welcome-section">
+                <div>
+                    <p class="eyebrow">DOCUMENT SECURITY WORKSPACE</p>
+                    <h2>Protect your sensitive data.</h2>
+                    <p class="welcome-description">
+                        Upload documents, detect sensitive information,
+                        and generate redacted copies.
+                    </p>
+                </div>
+
+                <div class="shield-icon">⬡</div>
+            </section>
+
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Documents processed</p>
+                    <h3 id="documents-count">0</h3>
+                    <span>In this session</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Sensitive items detected</p>
+                    <h3 id="detections-count">0</h3>
+                    <span>Across processed files</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Documents protected</p>
+                    <h3 id="protected-count">0</h3>
+                    <span>Successfully processed</span>
+                </div>
+
+            </section>
+
+
+            <!-- Upload section -->
+            <section class="upload-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Upload a document</h2>
+                        <p>Select a file to begin the redaction process.</p>
+                    </div>
+
+                    <span class="secure-label">
+                        <span class="status-dot"></span>
+                        Local processing
+                    </span>
+                </div>
+
+
+                <div class="upload-box" id="drop-zone">
+
+                    <div class="upload-icon">↑</div>
+
+                    <h3>Drag and drop your file here</h3>
+
+                    <p>or browse files from your computer</p>
+
+                    <label for="file-input" class="browse-button">
+                        Browse files
+                    </label>
+
+                    <input
+                        type="file"
+                        id="file-input"
+                        accept=".txt,.csv,.pdf"
+                        hidden
+                    >
+
+                    <div class="file-formats">
+                        <span>TXT</span>
+                        <span>CSV</span>
+                        <span>PDF</span>
+                        <span>Maximum size: 5 MB</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Selected file -->
+                <div class="selected-file hidden" id="selected-file">
+
+                    <div class="file-icon">DOC</div>
+
+                    <div class="file-details">
+                        <h4 id="file-name">document.pdf</h4>
+                        <p id="file-size">0 KB</p>
+                    </div>
+
+                    <button id="remove-file" class="remove-button">
+                        Remove
+                    </button>
+
+                </div>
+
+
+                <div class="upload-actions">
+                    <p id="upload-message">
+                        Your document will be checked before processing.
+                    </p>
+
+                    <button id="process-button" disabled>
+                        Process document →
+                    </button>
+                </div>
+
+            </section>
+
+
+            <!-- Results placeholder -->
+            <section class="results-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent activity</h2>
+                        <p>Your document processing history.</p>
+                    </div>
+                </div>
+
+                <div class="empty-state" id="empty-state">
+                    <div class="empty-icon">◫</div>
+                    <h3>No documents processed yet</h3>
+                    <p>Your processing activity will appear here.</p>
+                </div>
+
+            </section>
+
+            <footer>
+                RedactX · Document Privacy Platform
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

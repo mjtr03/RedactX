@@ -1,0 +1,13 @@
+.venv
+.git
+.vscode
+**/__pycache__
+*.pyc
+.pytest_cache
+outputs
+pdf_test_outputs
+*.pdf
+*.zip
+.env
+.env.*
+*.log

@@ -1,0 +1,8 @@
+RedactX Security Test
+
+Employee: Alice
+Email: [EMAIL REDACTED]
+Phone: [PHONE REDACTED]
+
+API_KEY=[SECRET REDACTED]
+Server IP: [IP ADDRESS REDACTED]
